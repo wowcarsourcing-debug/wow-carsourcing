@@ -609,7 +609,7 @@
       </a>
     </div>
     <div class="ronds-legende"><span>WhatsApp</span></div>
-    <p class="dispo">Disponible sur rendez-vous, selon mes horaires de chauffeure VTC.</p>
+    <p class="dispo">Disponible sur rendez-vous.</p>
     <p class="num"><span class="or-texte">+33 7 69 27 62 61</span></p>
   </div>
 </header>
@@ -633,7 +633,6 @@
   <div><strong>Livraison UE</strong><span>Selon la distance, sur devis</span></div>
 </div>
 
-<div class="ticker"><div class="ticker-piste" id="ticker-piste"></div></div>
 
 <section class="section-accueil">
   <div class="entete-section">
@@ -694,15 +693,6 @@
   <div id="arrivages-liste"></div>
 </section>
 
-<section class="section-accueil">
-  <div class="entete-section">
-    <div class="eyebrow trait">Votre recherche par marque</div>
-    <h2 class="titre-liste">Votre <span class="or-texte"><em>marque</em></span></h2>
-    <p class="sous-liste">Cliquez sur une marque pour voir sa page dédiée.</p>
-  </div>
-  <div id="marques-grille"></div>
-  <div class="centre"><a class="bouton-or" href="#contenu">Voir tous les véhicules</a></div>
-</section>
 
 <section class="presentation" id="pourquoi">
   <div class="filet"><span>◆</span></div>
@@ -1144,12 +1134,6 @@ function renderAccueilHaut() {
   document.getElementById("arrivages-liste").innerHTML = arrivages.length
     ? `<div class="cartes">${arrivages.map(carte).join("")}</div>`
     : ``;
-  document.getElementById("marques-grille").innerHTML = `<div class="grille-marques">` + MARQUES.map(m => {
-    const n = ANNONCES.filter(a => a.marque === m).length;
-    return `<button class="marque-tuile" data-marque="${echapper(m)}"><span class="nom">${echapper(m)}</span><span class="etat">${n ? n + " annonce(s)" : "Sur demande"}</span></button>`;
-  }).join("") + `</div>`;
-  document.getElementById("ticker-piste").innerHTML = [...MARQUES, ...MARQUES]
-    .map(m => `<span>${echapper(m)}</span><span class="pt">◆</span>`).join("");
 }
 const VITRINE = [
   { marque:"Porsche", modele:"718 Cayman GTS", annee:null, km:null, carburant:"Essence", boite:"Automatique", prix:null, photo:"porsche-718-1.jpg", coup:true, fiche:"fiche-718" },
@@ -1222,13 +1206,6 @@ document.getElementById("arrivages-liste").addEventListener("click", e => {
   document.getElementById("contenu").innerHTML = ficheDetail(etat.vehicule);
   document.getElementById("contenu").scrollIntoView({ behavior: "smooth", block: "start" });
 });
-document.getElementById("marques-grille").addEventListener("click", e => {
-  const t = e.target.closest(".marque-tuile");
-  if (!t) return;
-  etat.marque = t.dataset.marque; etat.energie = "essence"; etat.charge = "22kw"; etat.vehicule = null;
-  rendre();
-  document.getElementById("contenu").scrollIntoView({ behavior: "smooth", block: "start" });
-});
 
 accueil("");
 </script>
@@ -1261,7 +1238,7 @@ en: {
 "Accueil": "Home", "Véhicules": "Vehicles", "Pourquoi nous": "Why us", "Prestations": "Services", "Recherche": "Search", "Contact": "Contact",
 "Voir les véhicules": "View vehicles",
 "Christelle, votre Partenaire de Confiance": "Christelle, your trusted partner",
-"Appeler": "Call", "Disponible sur rendez-vous, selon mes horaires de chauffeure VTC.": "Available by appointment, around my schedule as a private hire driver.",
+"Appeler": "Call", "Disponible sur rendez-vous.": "Available by appointment.",
 "Sourcing automobile · Auprès des concessions": "Car sourcing · Through dealerships",
 "Chaque voiture a son histoire.": "Every car has its story.", "Trouvons la Vôtre.": "Let's find yours.",
 "WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.": "WoW Car Sourcing supports you in finding your vehicle through dealerships. Selection, buying advice, paperwork and delivery: I take care of everything.",
@@ -1323,7 +1300,7 @@ de: {
 "Accueil": "Startseite", "Véhicules": "Fahrzeuge", "Pourquoi nous": "Warum wir", "Prestations": "Leistungen", "Recherche": "Suche", "Contact": "Kontakt",
 "Voir les véhicules": "Fahrzeuge ansehen",
 "Christelle, votre Partenaire de Confiance": "Christelle, Ihr vertrauensvoller Partner",
-"Appeler": "Anrufen", "Disponible sur rendez-vous, selon mes horaires de chauffeure VTC.": "Auf Termin erreichbar, abgestimmt auf meine Zeiten als VTC-Fahrerin.",
+"Appeler": "Anrufen", "Disponible sur rendez-vous.": "Auf Termin erreichbar.",
 "Sourcing automobile · Auprès des concessions": "Fahrzeugbeschaffung · Über Autohäuser",
 "Chaque voiture a son histoire.": "Jedes Auto hat seine Geschichte.", "Trouvons la Vôtre.": "Finden wir Ihre.",
 "WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.": "WoW Car Sourcing begleitet Sie bei der Suche nach Ihrem Fahrzeug über Autohäuser. Auswahl, Kaufberatung, Formalitäten und Lieferung: Ich kümmere mich um alles.",
@@ -1385,7 +1362,7 @@ ru: {
 "Accueil": "Главная", "Véhicules": "Автомобили", "Pourquoi nous": "Почему мы", "Prestations": "Услуги", "Recherche": "Поиск", "Contact": "Контакты",
 "Voir les véhicules": "Смотреть автомобили",
 "Christelle, votre Partenaire de Confiance": "Кристель, ваш надёжный партнёр",
-"Appeler": "Позвонить", "Disponible sur rendez-vous, selon mes horaires de chauffeure VTC.": "Доступна по записи, с учётом моего графика водителя VTC.",
+"Appeler": "Позвонить", "Disponible sur rendez-vous.": "Доступна по записи.",
 "Sourcing automobile · Auprès des concessions": "Подбор автомобилей · Через автосалоны",
 "Chaque voiture a son histoire.": "У каждого автомобиля своя история.", "Trouvons la Vôtre.": "Найдём вашу.",
 "WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.": "WoW Car Sourcing поможет вам найти автомобиль через автосалоны. Подбор, консультация при покупке, оформление и доставка — я беру всё на себя.",
@@ -1447,7 +1424,7 @@ uk: {
 "Accueil": "Головна", "Véhicules": "Автомобілі", "Pourquoi nous": "Чому ми", "Prestations": "Послуги", "Recherche": "Пошук", "Contact": "Контакти",
 "Voir les véhicules": "Переглянути автомобілі",
 "Christelle, votre Partenaire de Confiance": "Крістель, ваш надійний партнер",
-"Appeler": "Подзвонити", "Disponible sur rendez-vous, selon mes horaires de chauffeure VTC.": "Доступна за домовленістю, з урахуванням мого графіка водія VTC.",
+"Appeler": "Подзвонити", "Disponible sur rendez-vous.": "Доступна за домовленістю.",
 "Sourcing automobile · Auprès des concessions": "Підбір автомобілів · Через автосалони",
 "Chaque voiture a son histoire.": "У кожного автомобіля своя історія.", "Trouvons la Vôtre.": "Знайдемо вашу.",
 "WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.": "WoW Car Sourcing супроводжує вас у пошуку автомобіля через автосалони. Підбір, консультація щодо купівлі, оформлення та доставка — я займаюся всім.",
@@ -1509,7 +1486,7 @@ it: {
 "Accueil": "Home", "Véhicules": "Veicoli", "Pourquoi nous": "Perché noi", "Prestations": "Servizi", "Recherche": "Ricerca", "Contact": "Contatti",
 "Voir les véhicules": "Vedi i veicoli",
 "Christelle, votre Partenaire de Confiance": "Christelle, il vostro partner di fiducia",
-"Appeler": "Chiama", "Disponible sur rendez-vous, selon mes horaires de chauffeure VTC.": "Disponibile su appuntamento, in base ai miei orari di autista VTC.",
+"Appeler": "Chiama", "Disponible sur rendez-vous.": "Disponibile su appuntamento.",
 "Sourcing automobile · Auprès des concessions": "Sourcing automobilistico · Presso le concessionarie",
 "Chaque voiture a son histoire.": "Ogni auto ha la sua storia.", "Trouvons la Vôtre.": "Troviamo la vostra.",
 "WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.": "WoW Car Sourcing vi accompagna nella ricerca del vostro veicolo presso le concessionarie. Selezione, consulenza all'acquisto, pratiche e consegna: mi occupo di tutto.",
