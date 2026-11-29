@@ -212,10 +212,10 @@
 
   /* Accroche d'accueil : texte à gauche, photo à droite */
   .hero {
-    max-width: 1200px; margin: 0 auto; padding: 30px 20px 10px;
-    display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center;
+    max-width: none; margin: 0; padding: 30px 4vw 10px;
+    display: grid; grid-template-columns: 1fr; gap: 30px; align-items: center;
   }
-  .hero-texte h1 { margin: 0 0 18px; font-size: clamp(2.3rem, 5vw, 3.9rem); font-weight: 600; line-height: 1.05; }
+  .hero-texte h1 { margin: 0 0 18px; font-size: clamp(2.3rem, 6.6vw, 6.4rem); font-weight: 600; line-height: 1.05; }
   .hero-texte h1 em { display: block; font-style: italic; font-weight: 600; }
   .vedette-cadre { display: flex; justify-content: center; margin-top: 30px; }
   a.visuel-mini { display: block; position: relative; }
@@ -258,7 +258,7 @@
   .langues button.actif, .langues button:hover { background: var(--or-metal); color: #120d04; border-color: transparent; }
   .rond-flottant { position: fixed; right: 20px; bottom: 20px; width: 60px; height: 60px; z-index: 60; box-shadow: 0 6px 18px rgba(0,0,0,.6); }
   .rond-flottant svg { width: 28px; height: 28px; }
-  .hero-texte p { font-size: 1.15rem; line-height: 1.7; color: var(--champagne); margin: 0 0 28px; max-width: 520px; }
+  .hero-texte p { font-size: 1.35rem; line-height: 1.7; color: var(--champagne); margin: 0 0 28px; max-width: none; }
   .hero-boutons { display: flex; flex-wrap: wrap; gap: 12px; }
   .hero-boutons .bouton-or, .hero-boutons .bouton-contour { padding: 15px 26px; }
   .hero-photo {
@@ -624,7 +624,6 @@
       <a class="bouton-contour" href="https://wa.me/33769276261" target="_blank" rel="noopener">Parler à Votre Conseillère, Christelle</a>
     </div>
   </div>
-  <div class="hero-photo" role="img" aria-label="Voiture de sport"></div>
 </section>
 
 <div class="bande-or">
