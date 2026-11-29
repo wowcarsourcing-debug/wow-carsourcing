@@ -53,7 +53,10 @@
   .marque-script { font-family: 'Great Vibes', cursive; text-transform: none; letter-spacing: .01em; font-weight: 400; }
   .marque-menu { font-size: 1.9rem; line-height: 1; }
   .pied-marque.marque-script { font-size: 2.6rem; line-height: 1.1; }
-  header h1.marque-script { font-family: 'Great Vibes', cursive; text-transform: none; letter-spacing: .01em; font-weight: 400; font-size: clamp(3.2rem, 11vw, 5.8rem); line-height: 1.1; }
+  .marque-img { display: block; width: auto; height: auto; max-width: 100%; }
+  .marque-img-nav { height: 46px; }
+  .marque-img-pied { width: 200px; height: 200px; border-radius: 50%; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   header h1 {
     margin: 0;
     font-size: clamp(2rem, 6vw, 3.2rem);
@@ -581,7 +584,7 @@
   </div>
 </div>
 <nav class="navbar">
-  <a class="nav-logo" href="#top"><img src="logo.png" alt=""><span class="marque-script marque-menu">WoW Car Sourcing</span></a>
+  <a class="nav-logo" href="#top"><img src="logo.png" alt="WoW Car Sourcing"></a>
   <div class="nav-liens">
     <a href="#top">Accueil</a>
     <a href="#contenu">Véhicules</a>
@@ -600,7 +603,7 @@
 
 <header>
   <img class="logo" src="logo.png" alt="WoW Car Sourcing Premium">
-  <h1 class="or-texte marque-script">WoW Car Sourcing</h1>
+  <h1 class="sr-only">WoW Car Sourcing</h1>
   <div class="filet"><span>◆</span></div>
   <p class="signature">Christelle, votre Partenaire de Confiance</p>
   <div class="contact" id="contact">
@@ -618,7 +621,7 @@
 <section class="hero">
   <div class="hero-texte">
     <div class="eyebrow trait">Sourcing automobile · Auprès des concessions</div>
-    <h1>Chaque voiture a son histoire.<em class="or-texte">Trouvons la vôtre.</em></h1>
+    <h1>Chaque voiture a son histoire.<em class="or-texte">Trouvons la Vôtre.</em></h1>
     <p>WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.</p>
     <div class="hero-boutons">
       <a class="bouton-or" href="#contenu">Voir les véhicules</a>
@@ -808,7 +811,7 @@
 <footer class="pied-site">
   <div class="pied-grille">
     <div>
-      <div class="pied-marque or-texte marque-script">WoW Car Sourcing</div>
+      <div class="pied-marque"><img class="marque-img marque-img-pied" src="logo.png" alt="WoW Car Sourcing"></div>
       <div class="pied-sous-marque">Sourcing automobile · Auprès des concessions</div>
       <p>Sourcing de véhicules auprès des concessions. Accompagnement de la recherche à la remise des clés.</p>
     </div>
@@ -1265,7 +1268,7 @@ en: {
 "Christelle, votre Partenaire de Confiance": "Christelle, your trusted partner",
 "Appeler": "Call", "Disponible sur rendez-vous, selon mes horaires de chauffeure VTC.": "Available by appointment, around my schedule as a private hire driver.",
 "Sourcing automobile · Auprès des concessions": "Car sourcing · Through dealerships",
-"Chaque voiture a son histoire.": "Every car has its story.", "Trouvons la vôtre.": "Let's find yours.",
+"Chaque voiture a son histoire.": "Every car has its story.", "Trouvons la Vôtre.": "Let's find yours.",
 "WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.": "WoW Car Sourcing supports you in finding your vehicle through dealerships. Selection, buying advice, paperwork and delivery: I take care of everything.",
 "Parler à Votre Conseillère, Christelle": "Speak to your advisor, Christelle",
 "Concession": "Dealership", "Véhicules vendus par des concessions": "Vehicles sold by dealerships",
@@ -1327,7 +1330,7 @@ de: {
 "Christelle, votre Partenaire de Confiance": "Christelle, Ihr vertrauensvoller Partner",
 "Appeler": "Anrufen", "Disponible sur rendez-vous, selon mes horaires de chauffeure VTC.": "Auf Termin erreichbar, abgestimmt auf meine Zeiten als VTC-Fahrerin.",
 "Sourcing automobile · Auprès des concessions": "Fahrzeugbeschaffung · Über Autohäuser",
-"Chaque voiture a son histoire.": "Jedes Auto hat seine Geschichte.", "Trouvons la vôtre.": "Finden wir Ihre.",
+"Chaque voiture a son histoire.": "Jedes Auto hat seine Geschichte.", "Trouvons la Vôtre.": "Finden wir Ihre.",
 "WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.": "WoW Car Sourcing begleitet Sie bei der Suche nach Ihrem Fahrzeug über Autohäuser. Auswahl, Kaufberatung, Formalitäten und Lieferung: Ich kümmere mich um alles.",
 "Parler à Votre Conseillère, Christelle": "Mit Ihrer Beraterin Christelle sprechen",
 "Concession": "Autohaus", "Véhicules vendus par des concessions": "Fahrzeuge von Autohäusern verkauft",
@@ -1389,7 +1392,7 @@ ru: {
 "Christelle, votre Partenaire de Confiance": "Кристель, ваш надёжный партнёр",
 "Appeler": "Позвонить", "Disponible sur rendez-vous, selon mes horaires de chauffeure VTC.": "Доступна по записи, с учётом моего графика водителя VTC.",
 "Sourcing automobile · Auprès des concessions": "Подбор автомобилей · Через автосалоны",
-"Chaque voiture a son histoire.": "У каждого автомобиля своя история.", "Trouvons la vôtre.": "Найдём вашу.",
+"Chaque voiture a son histoire.": "У каждого автомобиля своя история.", "Trouvons la Vôtre.": "Найдём вашу.",
 "WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.": "WoW Car Sourcing поможет вам найти автомобиль через автосалоны. Подбор, консультация при покупке, оформление и доставка — я беру всё на себя.",
 "Parler à Votre Conseillère, Christelle": "Связаться с вашим консультантом, Кристель",
 "Concession": "Автосалон", "Véhicules vendus par des concessions": "Автомобили, продаваемые автосалонами",
@@ -1451,7 +1454,7 @@ uk: {
 "Christelle, votre Partenaire de Confiance": "Крістель, ваш надійний партнер",
 "Appeler": "Подзвонити", "Disponible sur rendez-vous, selon mes horaires de chauffeure VTC.": "Доступна за домовленістю, з урахуванням мого графіка водія VTC.",
 "Sourcing automobile · Auprès des concessions": "Підбір автомобілів · Через автосалони",
-"Chaque voiture a son histoire.": "У кожного автомобіля своя історія.", "Trouvons la vôtre.": "Знайдемо вашу.",
+"Chaque voiture a son histoire.": "У кожного автомобіля своя історія.", "Trouvons la Vôtre.": "Знайдемо вашу.",
 "WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.": "WoW Car Sourcing супроводжує вас у пошуку автомобіля через автосалони. Підбір, консультація щодо купівлі, оформлення та доставка — я займаюся всім.",
 "Parler à Votre Conseillère, Christelle": "Зв'язатися з вашою консультанткою, Крістель",
 "Concession": "Автосалон", "Véhicules vendus par des concessions": "Автомобілі, які продають автосалони",
@@ -1513,7 +1516,7 @@ it: {
 "Christelle, votre Partenaire de Confiance": "Christelle, il vostro partner di fiducia",
 "Appeler": "Chiama", "Disponible sur rendez-vous, selon mes horaires de chauffeure VTC.": "Disponibile su appuntamento, in base ai miei orari di autista VTC.",
 "Sourcing automobile · Auprès des concessions": "Sourcing automobilistico · Presso le concessionarie",
-"Chaque voiture a son histoire.": "Ogni auto ha la sua storia.", "Trouvons la vôtre.": "Troviamo la vostra.",
+"Chaque voiture a son histoire.": "Ogni auto ha la sua storia.", "Trouvons la Vôtre.": "Troviamo la vostra.",
 "WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.": "WoW Car Sourcing vi accompagna nella ricerca del vostro veicolo presso le concessionarie. Selezione, consulenza all'acquisto, pratiche e consegna: mi occupo di tutto.",
 "Parler à Votre Conseillère, Christelle": "Parla con la vostra consulente, Christelle",
 "Concession": "Concessionaria", "Véhicules vendus par des concessions": "Veicoli venduti dalle concessionarie",
