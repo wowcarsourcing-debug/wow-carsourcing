@@ -195,15 +195,18 @@
     position: sticky; top: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 16px;
     padding: 12px 24px; background: rgba(6,6,6,.94); backdrop-filter: blur(6px); border-bottom: 1px solid rgba(184,134,47,.5);
   }
-  .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--or-clair); font-weight: 600; letter-spacing: .16em; font-size: .95rem; text-transform: uppercase; }
+  .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--or-clair); font-weight: 600; letter-spacing: .08em; font-size: .85rem; text-transform: uppercase; white-space: nowrap; }
   .nav-logo img { width: 44px; height: 44px; border-radius: 50%; }
-  .nav-liens { display: flex; gap: 22px; flex-wrap: wrap; }
-  .nav-liens a { color: var(--champagne); text-decoration: none; text-transform: uppercase; letter-spacing: .12em; font-size: .82rem; }
+  .nav-liens { display: flex; gap: 18px; flex-wrap: nowrap; white-space: nowrap; }
+  .nav-liens a { color: var(--champagne); text-decoration: none; text-transform: uppercase; letter-spacing: .08em; font-size: .76rem; }
   .nav-liens a:hover { color: var(--or-clair); }
   .nav-actions { display: flex; align-items: center; gap: 12px; }
   .nav-actions .bouton-or { padding: 10px 18px; font-size: .8rem; }
   .rond-mini { width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--or); display: inline-flex; align-items: center; justify-content: center; background: radial-gradient(circle at 30% 25%, #221a0b, #0a0a0a); }
   .rond-mini svg { width: 20px; height: 20px; fill: none; stroke: var(--or-clair); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  @media (min-width: 901px) and (max-width: 1220px) { .nav-liens { gap: 12px; } .nav-liens a { font-size: .68rem; letter-spacing: .04em; } .navbar { gap: 10px; padding: 12px 16px; } .nav-actions .bouton-or { padding: 9px 12px; font-size: .72rem; letter-spacing: .04em; } .nav-logo { letter-spacing: .03em; } }
+  @media (min-width: 901px) and (max-width: 1040px) { .nav-actions .bouton-or { display: none; } }
+  @media (min-width: 901px) and (max-width: 960px) { .nav-liens { gap: 8px; } .nav-liens a { font-size: .62rem; } .nav-logo { font-size: .72rem; } }
   section, .recherche-zone, #contact, #prestations { scroll-margin-top: 90px; }
   @media (max-width: 900px) {
     .nav-liens { display: none; }
