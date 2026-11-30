@@ -563,6 +563,8 @@
     text-align: center; padding: 28px 20px 36px; font-size: .95rem; letter-spacing: .06em;
     color: var(--or-clair); border-top: 1px solid rgba(184,134,47,.35);
   }
+  [id] { scroll-margin-top: 190px; }
+  @media (max-width: 800px) { [id] { scroll-margin-top: 230px; } }
 </style>
 </head>
 <body>
@@ -1049,13 +1051,6 @@ function accueil(filtre) {
       `<button data-page="${i + 1}" class="${i + 1 === etatCatalogue.page ? "actif" : ""}">${i + 1}</button>`).join("") + `</div>`;
   }
 
-  html += `<div class="hero-liste section-marques"><div class="eyebrow">Recherche par marque</div><h2><span class="or-texte">Parcourir par marque</span></h2></div>`;
-  html += marques.length
-    ? `<div class="tuiles">` + marques.map(m => {
-        const n = ANNONCES.filter(a => a.marque === m).length;
-        return `<button class="tuile" data-marque="${echapper(m)}"><span class="nom">${echapper(m)}</span><span class="etat">${n ? n + " annonce(s)" : "Bientôt disponible"}</span></button>`;
-      }).join("") + `</div>`
-    : `<div class="vide">Cette marque n'apparaît pas encore sur le site. Utilisez la recherche ci-dessus pour nous indiquer le modèle.</div>`;
   document.getElementById("contenu").innerHTML = html;
 }
 function rendre() {
