@@ -563,8 +563,6 @@
     text-align: center; padding: 28px 20px 36px; font-size: .95rem; letter-spacing: .06em;
     color: var(--or-clair); border-top: 1px solid rgba(184,134,47,.35);
   }
-  [id] { scroll-margin-top: 190px; }
-  @media (max-width: 800px) { [id] { scroll-margin-top: 230px; } }
 </style>
 </head>
 <body>
@@ -606,7 +604,7 @@
   <p class="signature">Christelle, votre Partenaire de Confiance</p>
   <div class="contact" id="contact">
     <div class="ronds">
-      <a class="rond" href="https://wa.me/33769276261" target="_blank" rel="noopener" aria-label="Parlez à votre Conseillère, Christelle">
+      <a class="rond" href="https://wa.me/33769276261" target="_blank" rel="noopener" aria-label="Parler à Votre Conseillère, Christelle">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>
       </a>
     </div>
@@ -623,7 +621,7 @@
     <p>WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.</p>
     <div class="hero-boutons">
       <a class="bouton-or" href="#contenu">Voir les véhicules</a>
-      <a class="bouton-contour" href="https://wa.me/33769276261" target="_blank" rel="noopener">Parlez à votre Conseillère, Christelle</a>
+      <a class="bouton-contour" href="https://wa.me/33769276261" target="_blank" rel="noopener">Parler à Votre Conseillère, Christelle</a>
     </div>
   </div>
 </section>
@@ -635,6 +633,7 @@
   <div><strong>Livraison UE</strong><span>Selon la distance, sur devis</span></div>
 </div>
 
+<div class="ticker"><div class="ticker-piste" id="ticker-piste"></div></div>
 
 <section class="section-accueil">
   <div class="entete-section">
@@ -669,7 +668,7 @@
         <p class="petit">Je vous communique le prix et les conditions de livraison sur simple demande.</p>
         <div class="actions">
           <a class="bouton-or" href="https://wa.me/33769276261?text=Bonjour%20Christelle%2C%20je%20souhaite%20r%C3%A9server%20la%20Porsche%20718%20Cayman%20GTS." target="_blank" rel="noopener">Réserver ce véhicule</a>
-          <a class="bouton-whatsapp-vert" href="https://wa.me/33769276261?text=Bonjour%20Christelle%2C%20je%20souhaite%20des%20informations%20sur%20la%20Porsche%20718%20Cayman%20GTS." target="_blank" rel="noopener">Parlez à votre Conseillère, Christelle</a>
+          <a class="bouton-whatsapp-vert" href="https://wa.me/33769276261?text=Bonjour%20Christelle%2C%20je%20souhaite%20des%20informations%20sur%20la%20Porsche%20718%20Cayman%20GTS." target="_blank" rel="noopener">Parler à Votre Conseillère, Christelle</a>
         </div>
       </aside>
     </div>
@@ -695,12 +694,20 @@
   <div id="arrivages-liste"></div>
 </section>
 
+<section class="section-accueil">
+  <div class="entete-section">
+    <div class="eyebrow trait">Votre recherche par marque</div>
+    <h2 class="titre-liste">Votre <span class="or-texte"><em>marque</em></span></h2>
+    <p class="sous-liste">Cliquez sur une marque pour voir sa page dédiée.</p>
+  </div>
+  <div id="marques-grille"></div>
+  <div class="centre"><a class="bouton-or" href="#contenu">Voir tous les véhicules</a></div>
+</section>
 
 <section class="presentation" id="pourquoi">
   <div class="filet"><span>◆</span></div>
   <h2><span class="or-texte">Pourquoi WoW Car Sourcing ?</span></h2>
-  <p class="intro">WoW Car Sourcing est un projet que je porte depuis plusieurs années. Il est né d'un rêve : rendre la recherche d'un véhicule d'exception aussi élégante que le véhicule lui-même. Chaque voiture a son histoire, et je prends le temps de découvrir la vôtre.</p>
-  <p class="intro">WoW Car Sourcing est une activité de ma société, qui regroupe plusieurs métiers : sourcing automobile et chauffeure privée VTC. La société est actuellement immatriculée sous le nom WOW VTC and Rent. Je suis en train de modifier son objet social et son nom : ces changements seront mis à jour sur ce site.</p>
+  <p class="intro">J'ai créé WoW Car Sourcing pour vous accompagner dans l'achat de votre véhicule, de la première recherche à la remise des clés. Je me consacre à découvrir vos souhaits, pour être au plus proche de vos attentes et des options désirées, dans une recherche sur mesure.</p>
 </section>
 
 <div class="recherche-zone" id="recherche">
@@ -713,7 +720,7 @@
 
 <main>
   <div class="alerte">
-    Tous les véhicules présentés sur ce site ne sont pas stockés par mes soins : ils sont en concession automobile. Seules les annonces vendues par une concession figurent ici. Les prix et kilométrages sont donnés à titre indicatif et doivent être reconfirmés auprès de la concession. Le malus est à calculer avant tout engagement.
+    Tous les véhicules présentés sur ce site ne sont pas stockés par mes soins : ils sont en concession automobile. Seules les annonces vendues par une concession figurent ici. Les prix et kilométrages sont donnés à titre indicatif et doivent être reconfirmés auprès de la concession. Le malus est à calculer avant tout engagement pour les véhicules de moins de 6 000 km.
   </div>
   <div id="contenu"></div>
 </main>
@@ -777,7 +784,7 @@
       <p>Contactez-moi dès aujourd'hui pour échanger sur votre recherche.</p>
     </div>
     <div class="cta-boutons">
-      <a class="bouton-whatsapp-vert" href="https://wa.me/33769276261" target="_blank" rel="noopener">Parlez à votre Conseillère, Christelle</a>
+      <a class="bouton-whatsapp-vert" href="https://wa.me/33769276261" target="_blank" rel="noopener">Parler à Votre Conseillère, Christelle</a>
     </div>
   </div>
 </section>
@@ -996,7 +1003,7 @@ function ficheDetail(a) {
       </div>
       <div class="actions">
         <a class="bouton-or pleine" href="${lienWhatsApp(messageReservation(a))}" target="_blank" rel="noopener">Réserver ce véhicule</a>
-        <a class="bouton-contour pleine" href="${lienWhatsApp("Bonjour Christelle, j'aimerais des informations sur : " + a.marque + " " + a.modele + ".")}" target="_blank" rel="noopener">Parlez à votre Conseillère, Christelle</a>
+        <a class="bouton-contour pleine" href="${lienWhatsApp("Bonjour Christelle, j'aimerais des informations sur : " + a.marque + " " + a.modele + ".")}" target="_blank" rel="noopener">Parler à Votre Conseillère, Christelle</a>
       </div>
     </aside>
   </div>`;
@@ -1051,6 +1058,13 @@ function accueil(filtre) {
       `<button data-page="${i + 1}" class="${i + 1 === etatCatalogue.page ? "actif" : ""}">${i + 1}</button>`).join("") + `</div>`;
   }
 
+  html += `<div class="hero-liste section-marques"><div class="eyebrow">Recherche par marque</div><h2><span class="or-texte">Parcourir par marque</span></h2></div>`;
+  html += marques.length
+    ? `<div class="tuiles">` + marques.map(m => {
+        const n = ANNONCES.filter(a => a.marque === m).length;
+        return `<button class="tuile" data-marque="${echapper(m)}"><span class="nom">${echapper(m)}</span><span class="etat">${n ? n + " annonce(s)" : "Bientôt disponible"}</span></button>`;
+      }).join("") + `</div>`
+    : `<div class="vide">Cette marque n'apparaît pas encore sur le site. Utilisez la recherche ci-dessus pour nous indiquer le modèle.</div>`;
   document.getElementById("contenu").innerHTML = html;
 }
 function rendre() {
@@ -1130,6 +1144,12 @@ function renderAccueilHaut() {
   document.getElementById("arrivages-liste").innerHTML = arrivages.length
     ? `<div class="cartes">${arrivages.map(carte).join("")}</div>`
     : ``;
+  document.getElementById("marques-grille").innerHTML = `<div class="grille-marques">` + MARQUES.map(m => {
+    const n = ANNONCES.filter(a => a.marque === m).length;
+    return `<button class="marque-tuile" data-marque="${echapper(m)}"><span class="nom">${echapper(m)}</span><span class="etat">${n ? n + " annonce(s)" : "Sur demande"}</span></button>`;
+  }).join("") + `</div>`;
+  document.getElementById("ticker-piste").innerHTML = [...MARQUES, ...MARQUES]
+    .map(m => `<span>${echapper(m)}</span><span class="pt">◆</span>`).join("");
 }
 const VITRINE = [
   { marque:"Porsche", modele:"718 Cayman GTS", annee:null, km:null, carburant:"Essence", boite:"Automatique", prix:null, photo:"porsche-718-1.jpg", coup:true, fiche:"fiche-718" },
@@ -1187,7 +1207,7 @@ function ficheVitrine(v) {
         ${(v.extras || []).length ? `<ul class="fg-liste">${v.extras.map(x => `<li>${echapper(x)}</li>`).join("")}</ul>` : ""}
         <div class="fg-actions">
           <a class="bouton-or" href="${lienWhatsApp(msgReserver)}" target="_blank" rel="noopener">Réserver ce véhicule</a>
-          <a class="bouton-contour" href="${lienWhatsApp(msgInfo)}" target="_blank" rel="noopener">Parlez à votre Conseillère, Christelle</a>
+          <a class="bouton-contour" href="${lienWhatsApp(msgInfo)}" target="_blank" rel="noopener">Parler à Votre Conseillère, Christelle</a>
         </div>
       </div>
     </div>
@@ -1202,10 +1222,17 @@ document.getElementById("arrivages-liste").addEventListener("click", e => {
   document.getElementById("contenu").innerHTML = ficheDetail(etat.vehicule);
   document.getElementById("contenu").scrollIntoView({ behavior: "smooth", block: "start" });
 });
+document.getElementById("marques-grille").addEventListener("click", e => {
+  const t = e.target.closest(".marque-tuile");
+  if (!t) return;
+  etat.marque = t.dataset.marque; etat.energie = "essence"; etat.charge = "22kw"; etat.vehicule = null;
+  rendre();
+  document.getElementById("contenu").scrollIntoView({ behavior: "smooth", block: "start" });
+});
 
 accueil("");
 </script>
-  <a class="rond-mini rond-flottant" href="https://wa.me/33769276261" target="_blank" rel="noopener" aria-label="Parlez à votre Conseillère, Christelle">
+  <a class="rond-mini rond-flottant" href="https://wa.me/33769276261" target="_blank" rel="noopener" aria-label="Parler à Votre Conseillère, Christelle">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>
   </a>
 <script>
@@ -1238,14 +1265,14 @@ en: {
 "Sourcing automobile · Auprès des concessions": "Car sourcing · Through dealerships",
 "Chaque voiture a son histoire.": "Every car has its story.", "Trouvons la Vôtre.": "Let's find yours.",
 "WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.": "WoW Car Sourcing supports you in finding your vehicle through dealerships. Selection, buying advice, paperwork and delivery: I take care of everything.",
-"Parlez à votre Conseillère, Christelle": "Speak to your advisor, Christelle",
+"Parler à Votre Conseillère, Christelle": "Speak to your advisor, Christelle",
 "Concession": "Dealership", "Véhicules vendus par des concessions": "Vehicles sold by dealerships",
 "Clé en main": "Turnkey", "De la recherche à la remise des clés": "From search to handover of the keys",
 "Conseil d'achat": "Buying advice", "Un véhicule choisi selon vos besoins et vos options": "A vehicle chosen to match your needs and options",
 "Livraison UE": "EU delivery", "Selon la distance, sur devis": "Depending on distance, on quote",
 "Ma sélection": "My selection", "coup de cœur": "favourites", "Sélection exclusive du véhicule disponible immédiatement.": "Exclusive selection, available immediately.",
 "Coup de cœur": "Favourite", "Voir la fiche": "View details", "Prix sur demande": "Price on request",
-"Essence": "Petrol", "Automatique": "Automatic", "Réserver ce véhicule": "Reserve this vehicle", "Parlez à votre Conseillère, Christelle": "Speak to your advisor, Christelle", "Parlez à votre Conseillère, Christelle": "Speak to your advisor, Christelle",
+"Essence": "Petrol", "Automatique": "Automatic", "Réserver ce véhicule": "Reserve this vehicle", "Parler à Votre Conseillère, Christelle": "Speak to your advisor, Christelle", "Parler à Votre Conseillère, Christelle": "Speak to your advisor, Christelle",
 "← Retour à la sélection": "← Back to selection", "Porsche · Occasion · Disponible": "Porsche · Used · Available",
 "Prix": "Price", "Je vous communique le prix et les conditions de livraison sur simple demande.": "I will send you the price and delivery terms on request.",
 "Caractéristiques": "Specifications", "Marque": "Make", "Modèle": "Model", "Carrosserie": "Body", "Coupé": "Coupé", "Carburant": "Fuel", "Boîte": "Gearbox", "Automatique (PDK)": "Automatic (PDK)", "Couleur": "Colour", "Noir": "Black",
@@ -1255,9 +1282,9 @@ en: {
 "Votre recherche par marque": "Search by make", "Votre": "Your", "marque": "make", "Cliquez sur une marque pour voir sa page dédiée.": "Click on a make to see its dedicated page.",
 "Voir tous les véhicules": "View all vehicles",
 "Pourquoi WoW Car Sourcing ?": "Why WoW Car Sourcing?",
-"WoW Car Sourcing est un projet que je porte depuis plusieurs années. Il est né d'un rêve : rendre la recherche d'un véhicule d'exception aussi élégante que le véhicule lui-même. Chaque voiture a son histoire, et je prends le temps de découvrir la vôtre.": "WoW Car Sourcing is a project I have been carrying for several years. It was born from a dream: to make the search for an exceptional vehicle as refined as the car itself. Every car has its story, and I take the time to discover yours.", "WoW Car Sourcing est une activité de ma société, qui regroupe plusieurs métiers : sourcing automobile et chauffeure privée VTC. La société est actuellement immatriculée sous le nom WOW VTC and Rent. Je suis en train de modifier son objet social et son nom : ces changements seront mis à jour sur ce site.": "WoW Car Sourcing is one activity of my company, which brings together several businesses: car sourcing and private hire driving (VTC). The company is currently registered under the name WOW VTC and Rent. I am in the process of amending its corporate purpose and its name, and these changes will be updated on this website.",
+"J'ai créé WoW Car Sourcing pour vous accompagner dans l'achat de votre véhicule, de la première recherche à la remise des clés. Je me consacre à découvrir vos souhaits, pour être au plus proche de vos attentes et des options désirées, dans une recherche sur mesure.": "I created WoW Car Sourcing to support you in buying your vehicle, from the first search to handover of the keys. I take the time to understand your wishes, so that I stay as close as possible to your expectations and desired options, in a tailor-made search.",
 "Rechercher": "Search", "Indiquez le modèle recherché (ex. Porsche 911 GT3)": "Enter the model you are looking for (e.g. Porsche 911 GT3)",
-"Tous les véhicules présentés sur ce site ne sont pas stockés par mes soins : ils sont en concession automobile. Seules les annonces vendues par une concession figurent ici. Les prix et kilométrages sont donnés à titre indicatif et doivent être reconfirmés auprès de la concession. Le malus est à calculer avant tout engagement.": "All vehicles presented on this site are not stocked by me: they are at dealerships. Only listings sold by a dealership appear here. Prices and mileage are indicative and must be reconfirmed with the dealership. The malus tax must be calculated before any commitment.",
+"Tous les véhicules présentés sur ce site ne sont pas stockés par mes soins : ils sont en concession automobile. Seules les annonces vendues par une concession figurent ici. Les prix et kilométrages sont donnés à titre indicatif et doivent être reconfirmés auprès de la concession. Le malus est à calculer avant tout engagement pour les véhicules de moins de 6 000 km.": "All vehicles presented on this site are not stocked by me: they are at dealerships. Only listings sold by a dealership appear here. Prices and mileage are indicative and must be reconfirmed with the dealership. The malus tax must be calculated before any commitment for vehicles with less than 6,000 km.",
 "Une solution": "A turnkey", "clé en main": "solution", "De la recherche à la remise des clés, je gère chaque étape avec rigueur et transparence.": "From search to handover of the keys, I manage each step with rigour and transparency.",
 "Je m'occupe de tout, de la recherche jusqu'à la remise des clés.": "I take care of everything, from the search to the handover of the keys.",
 "Je me consacre à découvrir votre personnalité et vos options souhaitées, pour vous guider vers le véhicule qui vous correspond le plus.": "I take the time to discover your personality and desired options, to guide you to the vehicle that suits you best.",
@@ -1275,7 +1302,7 @@ en: {
 "Laisser un avis": "Leave a review", "Nos partenaires": "Our partners", "Un financement de": "Financing you can", "confiance": "trust",
 "Un partenariat avec une banque professionnelle pour le financement de votre véhicule.": "A partnership with a professional bank for financing your vehicle.",
 "Trouvons votre prochain": "Let's find your next", "véhicule ensemble": "vehicle together", "Contactez-moi dès aujourd'hui pour échanger sur votre recherche.": "Contact me today to discuss your search.",
-"Parlez à votre Conseillère, Christelle": "Speak to your advisor, Christelle", "Parlez à votre Conseillère, Christelle": "Speak to your advisor, Christelle",
+"Parler à Votre Conseillère, Christelle": "Speak to your advisor, Christelle", "Parler à Votre Conseillère, Christelle": "Speak to your advisor, Christelle",
 "Sourcing de véhicules auprès des concessions. Accompagnement de la recherche à la remise des clés.": "Vehicle sourcing through dealerships. Support from search to handover of the keys.",
 "Navigation": "Navigation", "Services": "Services", "Démarches": "Paperwork",
 "Voir →": "View →", "Photos à venir": "Photos coming soon", "← Retour aux annonces": "← Back to listings", "Mon accompagnement": "My support",
@@ -1300,14 +1327,14 @@ de: {
 "Sourcing automobile · Auprès des concessions": "Fahrzeugbeschaffung · Über Autohäuser",
 "Chaque voiture a son histoire.": "Jedes Auto hat seine Geschichte.", "Trouvons la Vôtre.": "Finden wir Ihre.",
 "WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.": "WoW Car Sourcing begleitet Sie bei der Suche nach Ihrem Fahrzeug über Autohäuser. Auswahl, Kaufberatung, Formalitäten und Lieferung: Ich kümmere mich um alles.",
-"Parlez à votre Conseillère, Christelle": "Mit Ihrer Beraterin Christelle sprechen",
+"Parler à Votre Conseillère, Christelle": "Mit Ihrer Beraterin Christelle sprechen",
 "Concession": "Autohaus", "Véhicules vendus par des concessions": "Fahrzeuge von Autohäusern verkauft",
 "Clé en main": "Schlüsselfertig", "De la recherche à la remise des clés": "Von der Suche bis zur Schlüsselübergabe",
 "Conseil d'achat": "Kaufberatung", "Un véhicule choisi selon vos besoins et vos options": "Ein Fahrzeug, passend zu Ihren Bedürfnissen und Optionen",
 "Livraison UE": "Lieferung EU", "Selon la distance, sur devis": "Je nach Entfernung, auf Angebot",
 "Ma sélection": "Meine Auswahl", "coup de cœur": "Herzensstücke", "Sélection exclusive du véhicule disponible immédiatement.": "Exklusive Auswahl, sofort verfügbar.",
 "Coup de cœur": "Herzensstück", "Voir la fiche": "Details ansehen", "Prix sur demande": "Preis auf Anfrage",
-"Essence": "Benzin", "Automatique": "Automatik", "Réserver ce véhicule": "Dieses Fahrzeug reservieren", "Parlez à votre Conseillère, Christelle": "Mit Ihrer Beraterin Christelle sprechen", "Parlez à votre Conseillère, Christelle": "Mit Ihrer Beraterin Christelle sprechen",
+"Essence": "Benzin", "Automatique": "Automatik", "Réserver ce véhicule": "Dieses Fahrzeug reservieren", "Parler à Votre Conseillère, Christelle": "Mit Ihrer Beraterin Christelle sprechen", "Parler à Votre Conseillère, Christelle": "Mit Ihrer Beraterin Christelle sprechen",
 "← Retour à la sélection": "← Zurück zur Auswahl", "Porsche · Occasion · Disponible": "Porsche · Gebraucht · Verfügbar",
 "Prix": "Preis", "Je vous communique le prix et les conditions de livraison sur simple demande.": "Preis und Lieferbedingungen sende ich Ihnen auf Anfrage.",
 "Caractéristiques": "Technische Daten", "Marque": "Marke", "Modèle": "Modell", "Carrosserie": "Karosserie", "Coupé": "Coupé", "Carburant": "Kraftstoff", "Boîte": "Getriebe", "Automatique (PDK)": "Automatik (PDK)", "Couleur": "Farbe", "Noir": "Schwarz",
@@ -1317,9 +1344,9 @@ de: {
 "Votre recherche par marque": "Suche nach Marke", "Votre": "Ihre", "marque": "Marke", "Cliquez sur une marque pour voir sa page dédiée.": "Klicken Sie auf eine Marke, um die zugehörige Seite zu sehen.",
 "Voir tous les véhicules": "Alle Fahrzeuge ansehen",
 "Pourquoi WoW Car Sourcing ?": "Warum WoW Car Sourcing?",
-"WoW Car Sourcing est un projet que je porte depuis plusieurs années. Il est né d'un rêve : rendre la recherche d'un véhicule d'exception aussi élégante que le véhicule lui-même. Chaque voiture a son histoire, et je prends le temps de découvrir la vôtre.": "WoW Car Sourcing ist ein Projekt, das ich seit mehreren Jahren verfolge. Es entstand aus einem Traum: die Suche nach einem außergewöhnlichen Fahrzeug so stilvoll zu gestalten wie das Fahrzeug selbst. Jedes Auto hat seine Geschichte, und ich nehme mir die Zeit, Ihre zu entdecken.", "WoW Car Sourcing est une activité de ma société, qui regroupe plusieurs métiers : sourcing automobile et chauffeure privée VTC. La société est actuellement immatriculée sous le nom WOW VTC and Rent. Je suis en train de modifier son objet social et son nom : ces changements seront mis à jour sur ce site.": "WoW Car Sourcing ist eine Tätigkeit meines Unternehmens, das mehrere Geschäftsbereiche vereint: Fahrzeugsourcing und Privatfahrten mit Fahrer (VTC). Das Unternehmen ist derzeit unter dem Namen WOW VTC and Rent eingetragen. Ich ändere gerade seinen Unternehmensgegenstand und seinen Namen; diese Änderungen werden auf dieser Website aktualisiert.",
+"J'ai créé WoW Car Sourcing pour vous accompagner dans l'achat de votre véhicule, de la première recherche à la remise des clés. Je me consacre à découvrir vos souhaits, pour être au plus proche de vos attentes et des options désirées, dans une recherche sur mesure.": "Ich habe WoW Car Sourcing gegründet, um Sie beim Kauf Ihres Fahrzeugs zu begleiten, von der ersten Suche bis zur Schlüsselübergabe. Ich nehme mir Zeit, Ihre Wünsche zu erfassen, um Ihren Erwartungen und gewünschten Optionen so nah wie möglich zu kommen – in einer maßgeschneiderten Suche.",
 "Rechercher": "Suchen", "Indiquez le modèle recherché (ex. Porsche 911 GT3)": "Gesuchtes Modell angeben (z. B. Porsche 911 GT3)",
-"Tous les véhicules présentés sur ce site ne sont pas stockés par mes soins : ils sont en concession automobile. Seules les annonces vendues par une concession figurent ici. Les prix et kilométrages sont donnés à titre indicatif et doivent être reconfirmés auprès de la concession. Le malus est à calculer avant tout engagement.": "Alle auf dieser Seite gezeigten Fahrzeuge lagern nicht bei mir: Sie stehen bei Autohäusern. Hier erscheinen nur Angebote, die von einem Autohaus verkauft werden. Preise und Kilometerstände sind unverbindlich und müssen beim Autohaus bestätigt werden. Die Malus-Steuer ist vor jeder Verpflichtung zu berechnen.",
+"Tous les véhicules présentés sur ce site ne sont pas stockés par mes soins : ils sont en concession automobile. Seules les annonces vendues par une concession figurent ici. Les prix et kilométrages sont donnés à titre indicatif et doivent être reconfirmés auprès de la concession. Le malus est à calculer avant tout engagement pour les véhicules de moins de 6 000 km.": "Alle auf dieser Seite gezeigten Fahrzeuge lagern nicht bei mir: Sie stehen bei Autohäusern. Hier erscheinen nur Angebote, die von einem Autohaus verkauft werden. Preise und Kilometerstände sind unverbindlich und müssen beim Autohaus bestätigt werden. Die Malus-Steuer ist vor jeder Verpflichtung zu berechnen, bei Fahrzeugen mit weniger als 6.000 km.",
 "Une solution": "Eine schlüsselfertige", "clé en main": "Lösung", "De la recherche à la remise des clés, je gère chaque étape avec rigueur et transparence.": "Von der Suche bis zur Schlüsselübergabe begleite ich jeden Schritt mit Sorgfalt und Transparenz.",
 "Je m'occupe de tout, de la recherche jusqu'à la remise des clés.": "Ich kümmere mich um alles, von der Suche bis zur Schlüsselübergabe.",
 "Je me consacre à découvrir votre personnalité et vos options souhaitées, pour vous guider vers le véhicule qui vous correspond le plus.": "Ich nehme mir Zeit, Ihre Persönlichkeit und Ihre gewünschten Optionen kennenzulernen, um Sie zu dem Fahrzeug zu führen, das am besten zu Ihnen passt.",
@@ -1337,7 +1364,7 @@ de: {
 "Laisser un avis": "Bewertung abgeben", "Nos partenaires": "Unsere Partner", "Un financement de": "Eine Finanzierung", "confiance": "mit Vertrauen",
 "Un partenariat avec une banque professionnelle pour le financement de votre véhicule.": "Eine Partnerschaft mit einer Fachbank für die Finanzierung Ihres Fahrzeugs.",
 "Trouvons votre prochain": "Finden wir Ihr nächstes", "véhicule ensemble": "Fahrzeug gemeinsam", "Contactez-moi dès aujourd'hui pour échanger sur votre recherche.": "Kontaktieren Sie mich noch heute, um über Ihre Suche zu sprechen.",
-"Parlez à votre Conseillère, Christelle": "Mit Ihrer Beraterin Christelle sprechen", "Parlez à votre Conseillère, Christelle": "Mit Ihrer Beraterin Christelle sprechen",
+"Parler à Votre Conseillère, Christelle": "Mit Ihrer Beraterin Christelle sprechen", "Parler à Votre Conseillère, Christelle": "Mit Ihrer Beraterin Christelle sprechen",
 "Sourcing de véhicules auprès des concessions. Accompagnement de la recherche à la remise des clés.": "Fahrzeugbeschaffung über Autohäuser. Begleitung von der Suche bis zur Schlüsselübergabe.",
 "Navigation": "Navigation", "Services": "Leistungen", "Démarches": "Formalitäten",
 "Voir →": "Ansehen →", "Photos à venir": "Fotos folgen", "← Retour aux annonces": "← Zurück zu den Angeboten", "Mon accompagnement": "Meine Begleitung",
@@ -1362,14 +1389,14 @@ ru: {
 "Sourcing automobile · Auprès des concessions": "Подбор автомобилей · Через автосалоны",
 "Chaque voiture a son histoire.": "У каждого автомобиля своя история.", "Trouvons la Vôtre.": "Найдём вашу.",
 "WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.": "WoW Car Sourcing поможет вам найти автомобиль через автосалоны. Подбор, консультация при покупке, оформление и доставка — я беру всё на себя.",
-"Parlez à votre Conseillère, Christelle": "Связаться с вашим консультантом, Кристель",
+"Parler à Votre Conseillère, Christelle": "Связаться с вашим консультантом, Кристель",
 "Concession": "Автосалон", "Véhicules vendus par des concessions": "Автомобили, продаваемые автосалонами",
 "Clé en main": "Под ключ", "De la recherche à la remise des clés": "От поиска до передачи ключей",
 "Conseil d'achat": "Консультация при покупке", "Un véhicule choisi selon vos besoins et vos options": "Автомобиль, подобранный под ваши потребности и опции",
 "Livraison UE": "Доставка по ЕС", "Selon la distance, sur devis": "По расстоянию, по запросу",
 "Ma sélection": "Моя подборка", "coup de cœur": "фавориты", "Sélection exclusive du véhicule disponible immédiatement.": "Эксклюзивная подборка, доступна немедленно.",
 "Coup de cœur": "Фаворит", "Voir la fiche": "Подробнее", "Prix sur demande": "Цена по запросу",
-"Essence": "Бензин", "Automatique": "Автомат", "Réserver ce véhicule": "Забронировать автомобиль", "Parlez à votre Conseillère, Christelle": "Связаться с вашим консультантом, Кристель", "Parlez à votre Conseillère, Christelle": "Связаться с вашим консультантом, Кристель",
+"Essence": "Бензин", "Automatique": "Автомат", "Réserver ce véhicule": "Забронировать автомобиль", "Parler à Votre Conseillère, Christelle": "Связаться с вашим консультантом, Кристель", "Parler à Votre Conseillère, Christelle": "Связаться с вашим консультантом, Кристель",
 "← Retour à la sélection": "← Назад к подборке", "Porsche · Occasion · Disponible": "Porsche · С пробегом · В наличии",
 "Prix": "Цена", "Je vous communique le prix et les conditions de livraison sur simple demande.": "Цену и условия доставки сообщу по вашему запросу.",
 "Caractéristiques": "Характеристики", "Marque": "Марка", "Modèle": "Модель", "Carrosserie": "Кузов", "Coupé": "Купе", "Carburant": "Топливо", "Boîte": "Коробка передач", "Automatique (PDK)": "Автомат (PDK)", "Couleur": "Цвет", "Noir": "Чёрный",
@@ -1379,9 +1406,9 @@ ru: {
 "Votre recherche par marque": "Поиск по марке", "Votre": "Ваша", "marque": "марка", "Cliquez sur une marque pour voir sa page dédiée.": "Нажмите на марку, чтобы открыть её страницу.",
 "Voir tous les véhicules": "Все автомобили",
 "Pourquoi WoW Car Sourcing ?": "Почему WoW Car Sourcing?",
-"WoW Car Sourcing est un projet que je porte depuis plusieurs années. Il est né d'un rêve : rendre la recherche d'un véhicule d'exception aussi élégante que le véhicule lui-même. Chaque voiture a son histoire, et je prends le temps de découvrir la vôtre.": "WoW Car Sourcing — проект, который я вынашиваю уже несколько лет. Он родился из мечты: сделать поиск исключительного автомобиля таким же изысканным, как сам автомобиль. У каждой машины есть своя история, и я нахожу время, чтобы узнать вашу.", "WoW Car Sourcing est une activité de ma société, qui regroupe plusieurs métiers : sourcing automobile et chauffeure privée VTC. La société est actuellement immatriculée sous le nom WOW VTC and Rent. Je suis en train de modifier son objet social et son nom : ces changements seront mis à jour sur ce site.": "WoW Car Sourcing — одно из направлений моей компании, которая объединяет несколько видов деятельности: подбор автомобилей и частные перевозки с водителем (VTC). Сейчас компания зарегистрирована под названием WOW VTC and Rent. Я вношу изменения в её предмет деятельности и наименование; эти изменения будут отражены на этом сайте.",
+"J'ai créé WoW Car Sourcing pour vous accompagner dans l'achat de votre véhicule, de la première recherche à la remise des clés. Je me consacre à découvrir vos souhaits, pour être au plus proche de vos attentes et des options désirées, dans une recherche sur mesure.": "Я создала WoW Car Sourcing, чтобы сопровождать вас при покупке автомобиля — от первого поиска до передачи ключей. Я внимательно изучаю ваши пожелания, чтобы максимально точно соответствовать вашим ожиданиям и нужным опциям — в индивидуальном подборе.",
 "Rechercher": "Искать", "Indiquez le modèle recherché (ex. Porsche 911 GT3)": "Укажите искомую модель (напр. Porsche 911 GT3)",
-"Tous les véhicules présentés sur ce site ne sont pas stockés par mes soins : ils sont en concession automobile. Seules les annonces vendues par une concession figurent ici. Les prix et kilométrages sont donnés à titre indicatif et doivent être reconfirmés auprès de la concession. Le malus est à calculer avant tout engagement.": "Все автомобили на этом сайте хранятся не у меня: они находятся в автосалонах. Здесь размещены только объявления о продаже через автосалон. Цены и пробег указаны ориентировочно и должны быть уточнены в автосалоне. Налог малус рассчитывается до любого обязательства.",
+"Tous les véhicules présentés sur ce site ne sont pas stockés par mes soins : ils sont en concession automobile. Seules les annonces vendues par une concession figurent ici. Les prix et kilométrages sont donnés à titre indicatif et doivent être reconfirmés auprès de la concession. Le malus est à calculer avant tout engagement pour les véhicules de moins de 6 000 km.": "Все автомобили на этом сайте хранятся не у меня: они находятся в автосалонах. Здесь размещены только объявления о продаже через автосалон. Цены и пробег указаны ориентировочно и должны быть уточнены в автосалоне. Налог малус рассчитывается до любого обязательства для автомобилей с пробегом менее 6 000 км.",
 "Une solution": "Комплексное решение", "clé en main": "под ключ", "De la recherche à la remise des clés, je gère chaque étape avec rigueur et transparence.": "От поиска до передачи ключей я веду каждый этап с тщательностью и прозрачностью.",
 "Je m'occupe de tout, de la recherche jusqu'à la remise des clés.": "Я займусь всем — от поиска до передачи ключей.",
 "Je me consacre à découvrir votre personnalité et vos options souhaitées, pour vous guider vers le véhicule qui vous correspond le plus.": "Я уделяю внимание вашей личности и нужным опциям, чтобы подобрать автомобиль, который подходит вам лучше всего.",
@@ -1399,7 +1426,7 @@ ru: {
 "Laisser un avis": "Оставить отзыв", "Nos partenaires": "Наши партнёры", "Un financement de": "Финансирование", "confiance": "с доверием",
 "Un partenariat avec une banque professionnelle pour le financement de votre véhicule.": "Партнёрство с профессиональным банком для финансирования вашего автомобиля.",
 "Trouvons votre prochain": "Найдём ваш следующий", "véhicule ensemble": "автомобиль вместе", "Contactez-moi dès aujourd'hui pour échanger sur votre recherche.": "Свяжитесь со мной сегодня, чтобы обсудить ваш поиск.",
-"Parlez à votre Conseillère, Christelle": "Связаться с вашим консультантом, Кристель", "Parlez à votre Conseillère, Christelle": "Связаться с вашим консультантом, Кристель",
+"Parler à Votre Conseillère, Christelle": "Связаться с вашим консультантом, Кристель", "Parler à Votre Conseillère, Christelle": "Связаться с вашим консультантом, Кристель",
 "Sourcing de véhicules auprès des concessions. Accompagnement de la recherche à la remise des clés.": "Подбор автомобилей через автосалоны. Сопровождение от поиска до передачи ключей.",
 "Navigation": "Навигация", "Services": "Услуги", "Démarches": "Оформление",
 "Voir →": "Смотреть →", "Photos à venir": "Фото скоро", "← Retour aux annonces": "← Назад к объявлениям", "Mon accompagnement": "Моё сопровождение",
@@ -1424,14 +1451,14 @@ uk: {
 "Sourcing automobile · Auprès des concessions": "Підбір автомобілів · Через автосалони",
 "Chaque voiture a son histoire.": "У кожного автомобіля своя історія.", "Trouvons la Vôtre.": "Знайдемо вашу.",
 "WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.": "WoW Car Sourcing супроводжує вас у пошуку автомобіля через автосалони. Підбір, консультація щодо купівлі, оформлення та доставка — я займаюся всім.",
-"Parlez à votre Conseillère, Christelle": "Зв'язатися з вашою консультанткою, Крістель",
+"Parler à Votre Conseillère, Christelle": "Зв'язатися з вашою консультанткою, Крістель",
 "Concession": "Автосалон", "Véhicules vendus par des concessions": "Автомобілі, які продають автосалони",
 "Clé en main": "Під ключ", "De la recherche à la remise des clés": "Від пошуку до передачі ключів",
 "Conseil d'achat": "Консультація щодо купівлі", "Un véhicule choisi selon vos besoins et vos options": "Автомобіль, підібраний під ваші потреби й опції",
 "Livraison UE": "Доставка по ЄС", "Selon la distance, sur devis": "Залежно від відстані, за запитом",
 "Ma sélection": "Моя добірка", "coup de cœur": "фаворити", "Sélection exclusive du véhicule disponible immédiatement.": "Ексклюзивна добірка, доступна негайно.",
 "Coup de cœur": "Фаворит", "Voir la fiche": "Детальніше", "Prix sur demande": "Ціна за запитом",
-"Essence": "Бензин", "Automatique": "Автомат", "Réserver ce véhicule": "Забронювати автомобіль", "Parlez à votre Conseillère, Christelle": "Зв'язатися з вашою консультанткою, Крістель", "Parlez à votre Conseillère, Christelle": "Зв'язатися з вашою консультанткою, Крістель",
+"Essence": "Бензин", "Automatique": "Автомат", "Réserver ce véhicule": "Забронювати автомобіль", "Parler à Votre Conseillère, Christelle": "Зв'язатися з вашою консультанткою, Крістель", "Parler à Votre Conseillère, Christelle": "Зв'язатися з вашою консультанткою, Крістель",
 "← Retour à la sélection": "← Назад до добірки", "Porsche · Occasion · Disponible": "Porsche · Б/у · В наявності",
 "Prix": "Ціна", "Je vous communique le prix et les conditions de livraison sur simple demande.": "Ціну та умови доставки надішлю на ваш запит.",
 "Caractéristiques": "Характеристики", "Marque": "Марка", "Modèle": "Модель", "Carrosserie": "Кузов", "Coupé": "Купе", "Carburant": "Паливо", "Boîte": "Коробка передач", "Automatique (PDK)": "Автомат (PDK)", "Couleur": "Колір", "Noir": "Чорний",
@@ -1441,9 +1468,9 @@ uk: {
 "Votre recherche par marque": "Пошук за маркою", "Votre": "Ваша", "marque": "марка", "Cliquez sur une marque pour voir sa page dédiée.": "Натисніть на марку, щоб відкрити її сторінку.",
 "Voir tous les véhicules": "Усі автомобілі",
 "Pourquoi WoW Car Sourcing ?": "Чому WoW Car Sourcing?",
-"WoW Car Sourcing est un projet que je porte depuis plusieurs années. Il est né d'un rêve : rendre la recherche d'un véhicule d'exception aussi élégante que le véhicule lui-même. Chaque voiture a son histoire, et je prends le temps de découvrir la vôtre.": "WoW Car Sourcing — проєкт, який я виношую вже кілька років. Він народився з мрії: зробити пошук виняткового автомобіля таким же витонченим, як сам автомобіль. У кожного авто є своя історія, і я знаходжу час, щоб дізнатися вашу.", "WoW Car Sourcing est une activité de ma société, qui regroupe plusieurs métiers : sourcing automobile et chauffeure privée VTC. La société est actuellement immatriculée sous le nom WOW VTC and Rent. Je suis en train de modifier son objet social et son nom : ces changements seront mis à jour sur ce site.": "WoW Car Sourcing — один із напрямків моєї компанії, що об'єднує кілька видів діяльності: підбір автомобілів і приватні перевезення з водієм (VTC). Наразі компанію зареєстровано під назвою WOW VTC and Rent. Я вношу зміни до її предмета діяльності та найменування; ці зміни буде відображено на цьому сайті.",
+"J'ai créé WoW Car Sourcing pour vous accompagner dans l'achat de votre véhicule, de la première recherche à la remise des clés. Je me consacre à découvrir vos souhaits, pour être au plus proche de vos attentes et des options désirées, dans une recherche sur mesure.": "Я створила WoW Car Sourcing, щоб супроводжувати вас під час купівлі автомобіля — від першого пошуку до передачі ключів. Я уважно вивчаю ваші побажання, щоб максимально точно відповідати вашим очікуванням і потрібним опціям — в індивідуальному підборі.",
 "Rechercher": "Шукати", "Indiquez le modèle recherché (ex. Porsche 911 GT3)": "Вкажіть шукану модель (напр. Porsche 911 GT3)",
-"Tous les véhicules présentés sur ce site ne sont pas stockés par mes soins : ils sont en concession automobile. Seules les annonces vendues par une concession figurent ici. Les prix et kilométrages sont donnés à titre indicatif et doivent être reconfirmés auprès de la concession. Le malus est à calculer avant tout engagement.": "Усі автомобілі на цьому сайті зберігаються не у мене: вони знаходяться в автосалонах. Тут розміщено лише оголошення про продаж через автосалон. Ціни та пробіг вказані орієнтовно й мають бути уточнені в автосалоні. Податок малус розраховується до будь-яких зобов'язань.",
+"Tous les véhicules présentés sur ce site ne sont pas stockés par mes soins : ils sont en concession automobile. Seules les annonces vendues par une concession figurent ici. Les prix et kilométrages sont donnés à titre indicatif et doivent être reconfirmés auprès de la concession. Le malus est à calculer avant tout engagement pour les véhicules de moins de 6 000 km.": "Усі автомобілі на цьому сайті зберігаються не у мене: вони знаходяться в автосалонах. Тут розміщено лише оголошення про продаж через автосалон. Ціни та пробіг вказані орієнтовно й мають бути уточнені в автосалоні. Податок малус розраховується до будь-яких зобов'язань для автомобілів з пробігом менше 6 000 км.",
 "Une solution": "Комплексне рішення", "clé en main": "під ключ", "De la recherche à la remise des clés, je gère chaque étape avec rigueur et transparence.": "Від пошуку до передачі ключів я веду кожен етап із ретельністю та прозорістю.",
 "Je m'occupe de tout, de la recherche jusqu'à la remise des clés.": "Я займуся всім — від пошуку до передачі ключів.",
 "Je me consacre à découvrir votre personnalité et vos options souhaitées, pour vous guider vers le véhicule qui vous correspond le plus.": "Я приділяю увагу вашій особистості та потрібним опціям, щоб підібрати автомобіль, який вам найбільше підходить.",
@@ -1461,7 +1488,7 @@ uk: {
 "Laisser un avis": "Залишити відгук", "Nos partenaires": "Наші партнери", "Un financement de": "Фінансування", "confiance": "з довірою",
 "Un partenariat avec une banque professionnelle pour le financement de votre véhicule.": "Партнерство з професійним банком для фінансування вашого автомобіля.",
 "Trouvons votre prochain": "Знайдемо ваш наступний", "véhicule ensemble": "автомобіль разом", "Contactez-moi dès aujourd'hui pour échanger sur votre recherche.": "Зв'яжіться зі мною сьогодні, щоб обговорити ваш пошук.",
-"Parlez à votre Conseillère, Christelle": "Зв'язатися з вашою консультанткою, Крістель", "Parlez à votre Conseillère, Christelle": "Зв'язатися з вашою консультанткою, Крістель",
+"Parler à Votre Conseillère, Christelle": "Зв'язатися з вашою консультанткою, Крістель", "Parler à Votre Conseillère, Christelle": "Зв'язатися з вашою консультанткою, Крістель",
 "Sourcing de véhicules auprès des concessions. Accompagnement de la recherche à la remise des clés.": "Підбір автомобілів через автосалони. Супровід від пошуку до передачі ключів.",
 "Navigation": "Навігація", "Services": "Послуги", "Démarches": "Оформлення",
 "Voir →": "Дивитися →", "Photos à venir": "Фото незабаром", "← Retour aux annonces": "← Назад до оголошень", "Mon accompagnement": "Мій супровід",
@@ -1486,14 +1513,14 @@ it: {
 "Sourcing automobile · Auprès des concessions": "Sourcing automobilistico · Presso le concessionarie",
 "Chaque voiture a son histoire.": "Ogni auto ha la sua storia.", "Trouvons la Vôtre.": "Troviamo la vostra.",
 "WoW Car Sourcing vous accompagne dans la recherche de votre véhicule, auprès des Concessions. Sélection, conseil d'achat, démarches et livraison : je m'occupe de tout.": "WoW Car Sourcing vi accompagna nella ricerca del vostro veicolo presso le concessionarie. Selezione, consulenza all'acquisto, pratiche e consegna: mi occupo di tutto.",
-"Parlez à votre Conseillère, Christelle": "Parla con la vostra consulente, Christelle",
+"Parler à Votre Conseillère, Christelle": "Parla con la vostra consulente, Christelle",
 "Concession": "Concessionaria", "Véhicules vendus par des concessions": "Veicoli venduti dalle concessionarie",
 "Clé en main": "Chiavi in mano", "De la recherche à la remise des clés": "Dalla ricerca alla consegna delle chiavi",
 "Conseil d'achat": "Consulenza all'acquisto", "Un véhicule choisi selon vos besoins et vos options": "Un veicolo scelto in base alle vostre esigenze e alle vostre opzioni",
 "Livraison UE": "Consegna UE", "Selon la distance, sur devis": "In base alla distanza, su preventivo",
 "Ma sélection": "La mia selezione", "coup de cœur": "del cuore", "Sélection exclusive du véhicule disponible immédiatement.": "Selezione esclusiva, disponibile subito.",
 "Coup de cœur": "Del cuore", "Voir la fiche": "Vedi scheda", "Prix sur demande": "Prezzo su richiesta",
-"Essence": "Benzina", "Automatique": "Automatico", "Réserver ce véhicule": "Prenota questo veicolo", "Parlez à votre Conseillère, Christelle": "Parla con la vostra consulente, Christelle", "Parlez à votre Conseillère, Christelle": "Parla con la vostra consulente, Christelle",
+"Essence": "Benzina", "Automatique": "Automatico", "Réserver ce véhicule": "Prenota questo veicolo", "Parler à Votre Conseillère, Christelle": "Parla con la vostra consulente, Christelle", "Parler à Votre Conseillère, Christelle": "Parla con la vostra consulente, Christelle",
 "← Retour à la sélection": "← Torna alla selezione", "Porsche · Occasion · Disponible": "Porsche · Usata · Disponibile",
 "Prix": "Prezzo", "Je vous communique le prix et les conditions de livraison sur simple demande.": "Vi comunico prezzo e condizioni di consegna su semplice richiesta.",
 "Caractéristiques": "Caratteristiche", "Marque": "Marca", "Modèle": "Modello", "Carrosserie": "Carrozzeria", "Coupé": "Coupé", "Carburant": "Alimentazione", "Boîte": "Cambio", "Automatique (PDK)": "Automatico (PDK)", "Couleur": "Colore", "Noir": "Nero",
@@ -1503,9 +1530,9 @@ it: {
 "Votre recherche par marque": "Ricerca per marca", "Votre": "La vostra", "marque": "marca", "Cliquez sur une marque pour voir sa page dédiée.": "Clicca su una marca per vedere la sua pagina dedicata.",
 "Voir tous les véhicules": "Vedi tutti i veicoli",
 "Pourquoi WoW Car Sourcing ?": "Perché WoW Car Sourcing?",
-"WoW Car Sourcing est un projet que je porte depuis plusieurs années. Il est né d'un rêve : rendre la recherche d'un véhicule d'exception aussi élégante que le véhicule lui-même. Chaque voiture a son histoire, et je prends le temps de découvrir la vôtre.": "WoW Car Sourcing è un progetto che porto avanti da diversi anni. Nasce da un sogno: rendere la ricerca di un veicolo eccezionale elegante quanto il veicolo stesso. Ogni auto ha la sua storia, e mi prendo il tempo di scoprire la vostra.", "WoW Car Sourcing est une activité de ma société, qui regroupe plusieurs métiers : sourcing automobile et chauffeure privée VTC. La société est actuellement immatriculée sous le nom WOW VTC and Rent. Je suis en train de modifier son objet social et son nom : ces changements seront mis à jour sur ce site.": "WoW Car Sourcing è un'attività della mia società, che riunisce diversi settori: ricerca di veicoli e trasporto privato con autista (VTC). La società è attualmente registrata con il nome WOW VTC and Rent. Sto modificando il suo oggetto sociale e il nome; queste modifiche saranno aggiornate su questo sito.",
+"J'ai créé WoW Car Sourcing pour vous accompagner dans l'achat de votre véhicule, de la première recherche à la remise des clés. Je me consacre à découvrir vos souhaits, pour être au plus proche de vos attentes et des options désirées, dans une recherche sur mesure.": "Ho creato WoW Car Sourcing per accompagnarvi nell'acquisto del vostro veicolo, dalla prima ricerca alla consegna delle chiavi. Mi dedico a scoprire i vostri desideri, per restare il più vicino possibile alle vostre attese e alle opzioni che desiderate, in una ricerca su misura.",
 "Rechercher": "Cerca", "Indiquez le modèle recherché (ex. Porsche 911 GT3)": "Indicate il modello cercato (es. Porsche 911 GT3)",
-"Tous les véhicules présentés sur ce site ne sont pas stockés par mes soins : ils sont en concession automobile. Seules les annonces vendues par une concession figurent ici. Les prix et kilométrages sont donnés à titre indicatif et doivent être reconfirmés auprès de la concession. Le malus est à calculer avant tout engagement.": "Tutti i veicoli presentati su questo sito non sono stoccati da me: si trovano presso le concessionarie. Qui compaiono solo gli annunci venduti da una concessionaria. Prezzi e chilometraggi sono indicativi e vanno riconfermati con la concessionaria. Il malus va calcolato prima di qualsiasi impegno.",
+"Tous les véhicules présentés sur ce site ne sont pas stockés par mes soins : ils sont en concession automobile. Seules les annonces vendues par une concession figurent ici. Les prix et kilométrages sont donnés à titre indicatif et doivent être reconfirmés auprès de la concession. Le malus est à calculer avant tout engagement pour les véhicules de moins de 6 000 km.": "Tutti i veicoli presentati su questo sito non sono stoccati da me: si trovano presso le concessionarie. Qui compaiono solo gli annunci venduti da una concessionaria. Prezzi e chilometraggi sono indicativi e vanno riconfermati con la concessionaria. Il malus va calcolato prima di qualsiasi impegno per i veicoli con meno di 6.000 km.",
 "Une solution": "Una soluzione", "clé en main": "chiavi in mano", "De la recherche à la remise des clés, je gère chaque étape avec rigueur et transparence.": "Dalla ricerca alla consegna delle chiavi, seguo ogni tappa con rigore e trasparenza.",
 "Je m'occupe de tout, de la recherche jusqu'à la remise des clés.": "Mi occupo di tutto, dalla ricerca alla consegna delle chiavi.",
 "Je me consacre à découvrir votre personnalité et vos options souhaitées, pour vous guider vers le véhicule qui vous correspond le plus.": "Mi dedico a scoprire la vostra personalità e le opzioni che desiderate, per guidarvi verso il veicolo che vi corrisponde di più.",
@@ -1523,7 +1550,7 @@ it: {
 "Laisser un avis": "Lascia una recensione", "Nos partenaires": "I nostri partner", "Un financement de": "Un finanziamento", "confiance": "di fiducia",
 "Un partenariat avec une banque professionnelle pour le financement de votre véhicule.": "Una partnership con una banca professionale per il finanziamento del vostro veicolo.",
 "Trouvons votre prochain": "Troviamo il vostro prossimo", "véhicule ensemble": "veicolo insieme", "Contactez-moi dès aujourd'hui pour échanger sur votre recherche.": "Contattatemi oggi stesso per parlare della vostra ricerca.",
-"Parlez à votre Conseillère, Christelle": "Parla con la vostra consulente, Christelle", "Parlez à votre Conseillère, Christelle": "Parla con la vostra consulente, Christelle",
+"Parler à Votre Conseillère, Christelle": "Parla con la vostra consulente, Christelle", "Parler à Votre Conseillère, Christelle": "Parla con la vostra consulente, Christelle",
 "Sourcing de véhicules auprès des concessions. Accompagnement de la recherche à la remise des clés.": "Sourcing di veicoli presso le concessionarie. Accompagnamento dalla ricerca alla consegna delle chiavi.",
 "Navigation": "Navigazione", "Services": "Servizi", "Démarches": "Pratiche",
 "Voir →": "Vedi →", "Photos à venir": "Foto in arrivo", "← Retour aux annonces": "← Torna agli annunci", "Mon accompagnement": "Il mio accompagnamento",
